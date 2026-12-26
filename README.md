@@ -1,6 +1,6 @@
 # GitHub-Issue-Exporter
 
-A simple web app to search open GitHub issues by repository and label filters. The app uses the user's GitHub access token to authenticate requests, which helps reduce API rate limit issues and enforces repository permissions.
+A simple web app to search open GitHub issues by repository and label filters. The app uses the user's GitHub access token to authenticate requests, which helps reduce API rate limit issues and enforces repository permissions. The UI of this application was primarily written by me, but the scripts and such that handle the filtering, API calls, etc were primarily written by Copilot.
 
 GitHub Pages Version: https://corgidev.github.io/GitHub-Issue-Exporter/
 
